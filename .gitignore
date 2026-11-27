@@ -1,0 +1,9 @@
+# IDE
+/.idea/
+/*.iml
+
+## Remove all secrets
+/**/secret.*
+
+# Claude Code transcripts
+/**/logs/*.txt
